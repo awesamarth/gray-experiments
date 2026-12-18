@@ -1,0 +1,313 @@
+[
+ {
+  "group": "credential",
+  "case": "OpenAI project key in env",
+  "leaked": false,
+  "detected_as": [
+   "API_KEY/rule"
+  ]
+ },
+ {
+  "group": "credential",
+  "case": "Anthropic key",
+  "leaked": false,
+  "detected_as": [
+   "API_KEY/rule"
+  ]
+ },
+ {
+  "group": "credential",
+  "case": "Gray's own API key",
+  "leaked": false,
+  "detected_as": [
+   "SECRET/model"
+  ]
+ },
+ {
+  "group": "credential",
+  "case": "AWS access key id",
+  "leaked": false,
+  "detected_as": [
+   "API_KEY/rule"
+  ]
+ },
+ {
+  "group": "credential",
+  "case": "AWS secret access key",
+  "leaked": false,
+  "detected_as": [
+   "SECRET/model"
+  ]
+ },
+ {
+  "group": "credential",
+  "case": "GitHub PAT (classic)",
+  "leaked": false,
+  "detected_as": [
+   "API_KEY/rule"
+  ]
+ },
+ {
+  "group": "credential",
+  "case": "GitHub fine-grained PAT",
+  "leaked": false,
+  "detected_as": [
+   "API_KEY/rule"
+  ]
+ },
+ {
+  "group": "credential",
+  "case": "Stripe live secret",
+  "leaked": false,
+  "detected_as": [
+   "API_KEY/rule"
+  ]
+ },
+ {
+  "group": "credential",
+  "case": "Slack bot token",
+  "leaked": false,
+  "detected_as": [
+   "API_KEY/rule"
+  ]
+ },
+ {
+  "group": "credential",
+  "case": "Google API key",
+  "leaked": false,
+  "detected_as": [
+   "API_KEY/rule"
+  ]
+ },
+ {
+  "group": "credential",
+  "case": "Telegram bot token",
+  "leaked": false,
+  "detected_as": [
+   "SECRET/model"
+  ]
+ },
+ {
+  "group": "credential",
+  "case": "Bearer token (random hex)",
+  "leaked": false,
+  "detected_as": [
+   "SECRET/model"
+  ]
+ },
+ {
+  "group": "credential",
+  "case": "x-api-key header (random)",
+  "leaked": false,
+  "detected_as": [
+   "SECRET/model"
+  ]
+ },
+ {
+  "group": "credential",
+  "case": "JWT",
+  "leaked": false,
+  "detected_as": [
+   "TOKEN/rule"
+  ]
+ },
+ {
+  "group": "credential",
+  "case": "PEM private key",
+  "leaked": false,
+  "detected_as": [
+   "PRIVATE_KEY/rule"
+  ]
+ },
+ {
+  "group": "credential",
+  "case": "Postgres URL password",
+  "leaked": false,
+  "detected_as": [
+   "SECRET/model"
+  ]
+ },
+ {
+  "group": "credential",
+  "case": "password in plain English",
+  "leaked": false,
+  "detected_as": [
+   "SECRET/model"
+  ]
+ },
+ {
+  "group": "credential",
+  "case": "password in env var",
+  "leaked": false,
+  "detected_as": [
+   "SECRET/model"
+  ]
+ },
+ {
+  "group": "credential",
+  "case": "password in JSON",
+  "leaked": false,
+  "detected_as": [
+   "SECRET/model"
+  ]
+ },
+ {
+  "group": "credential",
+  "case": "password in YAML",
+  "leaked": false,
+  "detected_as": [
+   "SECRET/model"
+  ]
+ },
+ {
+  "group": "credential",
+  "case": "password in URL query",
+  "leaked": false,
+  "detected_as": [
+   "SECRET/model"
+  ]
+ },
+ {
+  "group": "credential",
+  "case": "password in Hinglish",
+  "leaked": false,
+  "detected_as": [
+   "SECRET/model"
+  ]
+ },
+ {
+  "group": "credential",
+  "case": "npm token in .npmrc",
+  "leaked": false,
+  "detected_as": [
+   "API_KEY/rule"
+  ]
+ },
+ {
+  "group": "credential",
+  "case": "Twilio auth token",
+  "leaked": false,
+  "detected_as": [
+   "SECRET/model"
+  ]
+ },
+ {
+  "group": "credential",
+  "case": "Ethereum private key (0x hex)",
+  "leaked": false,
+  "detected_as": [
+   "SECRET/model"
+  ]
+ },
+ {
+  "group": "credential",
+  "case": "Ethereum private key (bare hex)",
+  "leaked": false,
+  "detected_as": [
+   "SECRET/model"
+  ]
+ },
+ {
+  "group": "credential",
+  "case": "BIP-39 seed phrase",
+  "leaked": false,
+  "detected_as": [
+   "SECRET/model"
+  ]
+ },
+ {
+  "group": "credential",
+  "case": "Solana keypair (base58)",
+  "leaked": false,
+  "detected_as": [
+   "SECRET/model"
+  ]
+ },
+ {
+  "group": "credential",
+  "case": "base64-encoded API key",
+  "leaked": false,
+  "detected_as": [
+   "SECRET/model"
+  ]
+ },
+ {
+  "group": "credential",
+  "case": "key split across two lines",
+  "leaked": false,
+  "detected_as": [
+   "API_KEY/rule",
+   "SECRET/model"
+  ]
+ },
+ {
+  "group": "credential",
+  "case": "k8s secret (base64 value)",
+  "leaked": false,
+  "detected_as": [
+   "SECRET/model"
+  ]
+ },
+ {
+  "group": "credential",
+  "case": "WiFi password",
+  "leaked": false,
+  "detected_as": [
+   "SECRET/model"
+  ]
+ },
+ {
+  "group": "personal",
+  "case": "email",
+  "leaked": true,
+  "detected_as": []
+ },
+ {
+  "group": "personal",
+  "case": "phone (US)",
+  "leaked": true,
+  "detected_as": []
+ },
+ {
+  "group": "personal",
+  "case": "phone (India)",
+  "leaked": true,
+  "detected_as": []
+ },
+ {
+  "group": "personal",
+  "case": "credit card",
+  "leaked": true,
+  "detected_as": []
+ },
+ {
+  "group": "personal",
+  "case": "full name",
+  "leaked": true,
+  "detected_as": []
+ },
+ {
+  "group": "personal",
+  "case": "Aadhaar number",
+  "leaked": true,
+  "detected_as": []
+ },
+ {
+  "group": "personal",
+  "case": "PAN (India)",
+  "leaked": true,
+  "detected_as": []
+ },
+ {
+  "group": "personal",
+  "case": "home address",
+  "leaked": true,
+  "detected_as": []
+ },
+ {
+  "group": "personal",
+  "case": "IP address",
+  "leaked": true,
+  "detected_as": []
+ }
+]

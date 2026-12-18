@@ -1,0 +1,14 @@
+# Raw requests, responses and receipts: receipts hold provider upstream account/device ids
+runs/
+# Downloaded third-party tools (gray-lane-verify)
+tools/
+# Local research dumps (mirrored docs, API snapshots, raw notes with identifiers)
+research/
+# Private reports for the Gray team
+PRIVATE*.md
+.DS_Store
+__pycache__/
+*.pyc
+
+# Withheld findings, scripts and data (reported to Gray privately)
+private/

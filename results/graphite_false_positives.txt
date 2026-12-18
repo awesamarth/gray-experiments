@@ -1,0 +1,19 @@
+kept   git commit SHA                   
+kept   short git SHA in log             
+kept   sha256 file digest               
+kept   docker image digest              
+kept   UUID                             
+kept   EVM address (public)             
+kept   EVM tx hash (public)             
+kept   EVM contract bytes32 constant    
+kept   npm integrity hash               
+kept   CSS colour + hex id              
+kept   placeholder password in docs     
+kept   test fixture password            
+kept   password field name only         
+kept   API docs example key             
+kept   random-looking React key         
+kept   S3 object ETag                   
+kept   request id in logs               
+kept   base64 PNG snippet               
+0/18 non-secrets masked

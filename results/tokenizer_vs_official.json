@@ -1,0 +1,146 @@
+[
+ {
+  "model": "stepfun/step-5",
+  "side": "official",
+  "mixed": 57,
+  "code": 51,
+  "zh": 37,
+  "rare": 69
+ },
+ {
+  "model": "stepfun/step-5",
+  "side": "gray:af961e90",
+  "mixed": 57,
+  "code": 51,
+  "zh": 37,
+  "rare": 69
+ },
+ {
+  "model": "moonshotai/kimi-k3.1-pro",
+  "side": "official",
+  "mixed": 126,
+  "code": 115,
+  "zh": 101,
+  "rare": 135
+ },
+ {
+  "model": "moonshotai/kimi-k3.1-pro",
+  "side": "gray:af961e90",
+  "mixed": 126,
+  "code": 115,
+  "zh": 101,
+  "rare": 135
+ },
+ {
+  "model": "moonshotai/kimi-k3",
+  "side": "official",
+  "mixed": 126,
+  "code": 115,
+  "zh": 101,
+  "rare": 135
+ },
+ {
+  "model": "moonshotai/kimi-k3",
+  "side": "gray:af961e90",
+  "mixed": 126,
+  "code": 115,
+  "zh": 101,
+  "rare": 135
+ },
+ {
+  "model": "z-ai/glm-5.3",
+  "side": "official",
+  "mixed": 50,
+  "code": 42,
+  "zh": 29,
+  "rare": 63
+ },
+ {
+  "model": "z-ai/glm-5.3",
+  "side": "gray:af961e90",
+  "mixed": 50,
+  "code": 42,
+  "zh": 29,
+  "rare": 63
+ },
+ {
+  "model": "z-ai/glm-5.3",
+  "side": "gray:d633db5b",
+  "mixed": 50,
+  "code": 42,
+  "zh": 29,
+  "rare": 63
+ },
+ {
+  "model": "z-ai/glm-5.3-flash",
+  "side": "official",
+  "mixed": 50,
+  "code": 42,
+  "zh": 29,
+  "rare": 63
+ },
+ {
+  "model": "z-ai/glm-5.3-flash",
+  "side": "gray:af961e90",
+  "mixed": 50,
+  "code": 42,
+  "zh": 29,
+  "rare": 63
+ },
+ {
+  "model": "z-ai/glm-5.3-flash",
+  "side": "gray:d633db5b",
+  "mixed": 50,
+  "code": 42,
+  "zh": 29,
+  "rare": 63
+ },
+ {
+  "model": "minimax/minimax-m4",
+  "side": "official",
+  "mixed": 232,
+  "code": 228,
+  "zh": 214,
+  "rare": 247
+ },
+ {
+  "model": "minimax/minimax-m4",
+  "side": "gray:af961e90",
+  "mixed": 232,
+  "code": 228,
+  "zh": 214,
+  "rare": 247
+ },
+ {
+  "model": "tencent/hy4",
+  "side": "official",
+  "mixed": 56,
+  "code": 51,
+  "zh": 37,
+  "rare": 71
+ },
+ {
+  "model": "tencent/hy4",
+  "side": "gray:af961e90",
+  "mixed": 56,
+  "code": 51,
+  "zh": 37,
+  "rare": 71
+ },
+ {
+  "model": "xiaomi/mimo-v2.6-pro",
+  "side": "official",
+  "mixed": 49,
+  "code": 37,
+  "zh": 24,
+  "rare": 56
+ },
+ {
+  "model": "xiaomi/mimo-v2.6-pro",
+  "side": "gray:af961e90",
+  "mixed": 49,
+  "code": 37,
+  "zh": 24,
+  "rare": 56
+ }
+]
