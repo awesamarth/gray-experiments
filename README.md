@@ -21,10 +21,14 @@ Results: [`results/graphite_masking.json`](results/graphite_masking.json), [`res
 
 On the cheapest Claude route, identical requests sent without a client session header did not reuse the prompt cache. Each one was billed as a fresh cache write (1.25× the input price). With an `x-session-id` header that stays the same for the whole conversation, the cache worked as expected:
 
-| identical requests | cache writes | cache reads |
+| identical requests (Claude Haiku 5.5) | cache writes | cache reads |
 |---|---:|---:|
-| 5, no session header | 4 | 1 |
-| 4, `x-session-id: <uuid>` | 1 | 3 |
+| ~1.9k tokens, 5 requests, no session header | 4 | 1 |
+| ~1.9k tokens, 4 requests, `x-session-id: <uuid>` | 1 | 3 |
+| ~6.4k tokens, 4 requests, no session header | 4 | 0 |
+| ~6.4k tokens, 5 requests, `x-session-id: <uuid>` | 1 | 4 |
+
+On the ~6.4k-token message, a cache write cost ~$0.00024 and a cache read ~$0.00002, so each repeat was about 12× cheaper with the header.
 
 For an agent turn with 100k tokens of context, that is roughly the difference between ~$0.009 (cache read) and ~$0.148 (cache write) on this route.
 
